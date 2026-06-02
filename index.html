@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seth Insurance - Trusted Insurance Advisors in Delhi NCR</title>
+  <meta name="description" content="Seth Insurance provides personalised life, health, and general insurance plans from India's top 7 insurers. Serving 80+ families in Delhi NCR. Chat with us on WhatsApp.">
+  <meta name="keywords" content="insurance agent Delhi, LIC agent New Delhi, health insurance Delhi NCR, Star Health agent Delhi, car insurance Delhi NCR">
+  <link rel="canonical" href="https://sethinsurance.in">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Seth Insurance - Trusted Insurance Advisors in Delhi NCR">
+  <meta property="og:description" content="Personalised life, health, and general insurance from India's top insurers. WhatsApp us for a free quote.">
+  <meta property="og:url" content="https://sethinsurance.in">
+  <meta property="og:type" content="website">
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "InsuranceAgency",
+    "name": "Seth Insurance",
+    "url": "https://sethinsurance.in",
+    "telephone": "+919711558813",
+    "areaServed": "Delhi NCR",
+    "openingHours": "Mo-Sa 10:00-18:00",
+    "description": "Personalised life, health, and general insurance from India's leading insurers. Serving Delhi NCR families."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue-900: #0f2557;
+      --blue-800: #1e3a6e;
+      --blue-600: #2563eb;
+      --blue-100: #dbeafe;
+      --blue-50:  #eff6ff;
+      --green:      #25D366;
+      --green-dark: #128C7E;
+      --bg:    #f8fafc;
+      --white: #ffffff;
+      --text:  #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --radius: 14px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ────────────────── NAV ────────────────── */
+    nav {
+      position: sticky; top: 0; z-index: 200;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 6%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+      box-shadow: 0 1px 12px rgba(0,0,0,0.06);
+    }
+
+    .nav-logo {
+      display: flex; align-items: center; gap: 11px;
+      text-decoration: none; color: var(--text);
+    }
+    .nav-logo img {
+      height: 40px; width: auto; display: block;
+    }
+    .logo-name  { font-weight: 700; font-size: 16px; display: block; }
+    .logo-sub   { font-size: 11px; font-weight: 400; color: var(--muted); display: block; line-height: 1; }
+
+    .nav-links {
+      display: flex; align-items: center; gap: 30px; list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500;
+      transition: color .15s;
+    }
+    .nav-links a:hover { color: var(--blue-600); }
+
+    .btn-wa {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--green); color: #fff;
+      padding: 9px 18px; border-radius: 8px;
+      font-size: 13.5px; font-weight: 600; text-decoration: none;
+      transition: background .15s, transform .1s;
+    }
+    .btn-wa:hover { background: var(--green-dark); transform: translateY(-1px); }
+
+    /* ────────────────── HERO ────────────────── */
+    .hero {
+      background: linear-gradient(140deg, #0f2557 0%, #1d3d8a 50%, #2563eb 100%);
+      color: #fff;
+      padding: 96px 6% 88px;
+      position: relative; overflow: hidden;
+    }
+    .hero-pattern {
+      position: absolute; inset: 0; opacity: 0.04;
+      background-image:
+        radial-gradient(circle at 20% 50%, white 1px, transparent 1px),
+        radial-gradient(circle at 80% 20%, white 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .hero::after {
+      content: '';
+      position: absolute; right: -80px; top: -80px;
+      width: 480px; height: 480px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(99,179,237,0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner { position: relative; max-width: 640px; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: rgba(255,255,255,0.88); font-size: 12.5px; font-weight: 500;
+      padding: 6px 14px; border-radius: 100px; margin-bottom: 26px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 4.5vw, 50px);
+      font-weight: 800; line-height: 1.14;
+      margin-bottom: 20px; letter-spacing: -0.5px;
+    }
+    .hero h1 em { font-style: normal; color: #93c5fd; }
+
+    .hero p {
+      font-size: 17.5px; color: rgba(255,255,255,0.8);
+      margin-bottom: 38px; max-width: 500px; line-height: 1.75;
+    }
+
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .btn-hero-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--green); color: #fff;
+      padding: 15px 28px; border-radius: 10px;
+      font-size: 15.5px; font-weight: 700; text-decoration: none;
+      box-shadow: 0 4px 24px rgba(37,211,102,0.45);
+      transition: background .15s, transform .15s;
+    }
+    .btn-hero-primary:hover { background: #1ebe5d; transform: translateY(-2px); }
+
+    .btn-hero-secondary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: rgba(255,255,255,0.12);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      color: #fff; padding: 15px 28px; border-radius: 10px;
+      font-size: 15.5px; font-weight: 600; text-decoration: none;
+      transition: background .15s;
+    }
+    .btn-hero-secondary:hover { background: rgba(255,255,255,0.22); }
+
+    /* ────────────────── STATS BAR ────────────────── */
+    .stats-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap;
+    }
+    .stat {
+      flex: 1; min-width: 140px;
+      padding: 28px 24px; text-align: center;
+      border-right: 1px solid var(--border);
+    }
+    .stat:last-child { border-right: none; }
+    .stat-num {
+      font-size: 34px; font-weight: 800; color: var(--blue-800);
+      line-height: 1; margin-bottom: 5px;
+    }
+    .stat-lbl { font-size: 12.5px; color: var(--muted); font-weight: 500; }
+
+    /* ────────────────── SECTION SHELL ────────────────── */
+    section { padding: 80px 6%; }
+
+    .tag {
+      display: inline-block;
+      background: var(--blue-100); color: var(--blue-600);
+      font-size: 11.5px; font-weight: 700; letter-spacing: .9px; text-transform: uppercase;
+      padding: 5px 13px; border-radius: 100px; margin-bottom: 14px;
+    }
+    .sec-title {
+      font-size: clamp(22px, 3.2vw, 34px);
+      font-weight: 800; letter-spacing: -0.3px; margin-bottom: 10px;
+    }
+    .sec-sub {
+      font-size: 16.5px; color: var(--muted); max-width: 540px;
+      line-height: 1.75; margin-bottom: 44px;
+    }
+
+    /* ────────────────── SERVICES ────────────────── */
+    #services { background: var(--bg); }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+
+    .card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 30px;
+      transition: box-shadow .2s, transform .2s;
+    }
+    .card:hover { box-shadow: 0 10px 36px rgba(30,58,110,0.09); transform: translateY(-3px); }
+
+    .card-icon {
+      width: 50px; height: 50px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 18px;
+    }
+    .ci-blue   { background: #dbeafe; }
+    .ci-green  { background: #dcfce7; }
+    .ci-amber  { background: #fef3c7; }
+
+    .card h3   { font-size: 17px; font-weight: 700; margin-bottom: 9px; }
+    .card p    { font-size: 13.5px; color: var(--muted); line-height: 1.7; margin-bottom: 18px; }
+
+    .pill-row  { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+    .pill {
+      font-size: 11.5px; font-weight: 500; padding: 4px 10px; border-radius: 6px;
+      background: var(--bg); color: var(--muted); border: 1px solid var(--border);
+    }
+
+    .card-footer {
+      font-size: 12px; color: var(--blue-600); font-weight: 600;
+      border-top: 1px solid var(--border); padding-top: 14px;
+    }
+
+    /* ────────────────── PARTNERS ────────────────── */
+    #partners { background: var(--white); }
+
+    .partners-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+      gap: 14px;
+    }
+
+    .partner {
+      border: 1.5px solid var(--border); border-radius: 12px;
+      padding: 22px 14px; text-align: center;
+      transition: border-color .2s, box-shadow .2s;
+      cursor: default;
+    }
+    .partner:hover {
+      border-color: var(--blue-600);
+      box-shadow: 0 4px 18px rgba(37,99,235,0.1);
+    }
+    .p-logo-img {
+      width: 64px; height: 40px; object-fit: contain;
+      display: block; margin: 0 auto 10px;
+    }
+    .p-logo-fallback {
+      width: 54px; height: 54px; border-radius: 12px;
+      display: none;
+      align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 800; color: #fff;
+      margin: 0 auto 10px; letter-spacing: 0.3px;
+      text-align: center; line-height: 1.2;
+    }
+    .p-name { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .p-type { font-size: 11px; color: var(--muted); }
+
+    /* ────────────────── AGENTS ────────────────── */
+    #agents { background: var(--bg); }
+
+    .agents-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .agent-card {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 30px;
+      transition: box-shadow .2s, transform .2s;
+      text-align: center;
+    }
+    .agent-card:hover { box-shadow: 0 10px 36px rgba(30,58,110,0.09); transform: translateY(-3px); }
+
+    .agent-avatar {
+      width: 60px; height: 60px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-800), var(--blue-600));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; font-weight: 800; color: #fff;
+      margin: 0 auto 16px;
+    }
+
+    .agent-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+    .agent-reg {
+      font-size: 11.5px; color: var(--muted); font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .agent-insurers { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; justify-content: center; }
+    .insurer-tag {
+      font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 6px;
+      border: 1px solid var(--border); color: var(--text);
+    }
+    .it-life    { background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
+    .it-health  { background: #f0fdf4; border-color: #bbf7d0; color: #15803d; }
+    .it-general { background: #fffbeb; border-color: #fde68a; color: #b45309; }
+
+    .agent-codes {
+      width: 100%; border-collapse: collapse;
+      font-size: 12px; margin-bottom: 16px;
+    }
+    .agent-codes td {
+      padding: 4px 0;
+      color: var(--muted);
+    }
+    .agent-codes td:first-child { width: 55%; }
+    .agent-codes td:last-child { color: var(--text); }
+
+    .agent-note {
+      font-size: 12.5px; color: var(--muted); line-height: 1.6;
+      border-top: 1px solid var(--border); padding-top: 14px;
+    }
+
+    /* ────────────────── WHY US ────────────────── */
+    #why { background: var(--white); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .why-card {
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 26px;
+    }
+    .why-icon {
+      width: 42px; height: 42px; border-radius: 10px;
+      background: var(--blue-50); display: flex; align-items: center; justify-content: center;
+      margin-bottom: 14px;
+    }
+    .why-card h4 { font-size: 14.5px; font-weight: 700; margin-bottom: 7px; }
+    .why-card p  { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+    /* ────────────────── CONTACT ────────────────── */
+    #contact { background: var(--bg); }
+
+    .contact-grid {
+      display: grid; grid-template-columns: 1fr 1.1fr; gap: 52px;
+      align-items: start;
+    }
+
+    .cinfo-row {
+      display: flex; align-items: flex-start; gap: 14px; margin-bottom: 22px;
+    }
+    .ci-icon {
+      width: 40px; height: 40px; min-width: 40px; border-radius: 10px;
+      background: var(--blue-50); display: flex; align-items: center; justify-content: center;
+    }
+    .ci-label { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+    .ci-value { font-size: 15px; font-weight: 600; color: var(--text); }
+    .ci-value a { color: var(--text); text-decoration: none; }
+    .ci-value a:hover { color: var(--blue-600); }
+
+    .btn-wa-large {
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      background: var(--green); color: #fff;
+      padding: 16px 28px; border-radius: 12px; width: 100%;
+      font-size: 15.5px; font-weight: 700; text-decoration: none; margin-top: 24px;
+      box-shadow: 0 4px 24px rgba(37,211,102,0.3);
+      transition: background .15s, transform .15s;
+    }
+    .btn-wa-large:hover { background: #1ebe5d; transform: translateY(-2px); }
+
+    .btn-call-large {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--white); color: var(--blue-600);
+      border: 1.5px solid var(--blue-600);
+      padding: 14px 28px; border-radius: 12px; width: 100%;
+      font-size: 15px; font-weight: 600; text-decoration: none; margin-top: 12px;
+      transition: background .15s, color .15s;
+    }
+    .btn-call-large:hover { background: var(--blue-50); }
+
+    .meet-options {
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .meet-card {
+      display: flex; align-items: flex-start; gap: 16px;
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px 22px;
+    }
+    .meet-icon {
+      width: 44px; height: 44px; min-width: 44px; border-radius: 10px;
+      background: var(--blue-50); display: flex; align-items: center; justify-content: center;
+    }
+    .meet-card h4 { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+    .meet-card p  { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+    .contact-cta-box {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 32px;
+    }
+
+    /* ────────────────── FOOTER ────────────────── */
+    footer {
+      background: var(--blue-900); color: rgba(255,255,255,0.65);
+      padding: 36px 6%; text-align: center; font-size: 13px;
+    }
+    footer strong { color: #fff; }
+    footer a { color: rgba(255,255,255,0.65); text-decoration: none; }
+    footer a:hover { color: #fff; }
+    .footer-links {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;
+      list-style: none; margin: 12px 0;
+    }
+    .footer-copy { margin-top: 16px; font-size: 11.5px; opacity: .45; }
+
+    /* ────────────────── RESPONSIVE ────────────────── */
+    @media (max-width: 820px) {
+      nav { padding: 0 4%; }
+      .nav-links { display: none; }
+      .hero { padding: 64px 4% 64px; }
+      section { padding: 60px 4%; }
+      .stats-bar { padding: 0; }
+      .stat { border-right: none; border-bottom: 1px solid var(--border); flex: 100%; }
+      .stat:last-child { border-bottom: none; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .map-frame { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">
+    <img src="icon-logo-trans.png" alt="Seth Insurance logo">
+    <div>
+      <span class="logo-name">Seth Insurance</span>
+      <span class="logo-sub">Delhi NCR</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#partners">Partners</a></li>
+    <li><a href="#agents">Our Agents</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn-wa" href="https://wa.me/919711558813?text=Hi%2C%20I%27m%20interested%20in%20an%20insurance%20plan" target="_blank" rel="noopener noreferrer">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp Us
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home" aria-label="Hero">
+  <div class="hero-pattern" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-badge" aria-hidden="true">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Trusted Insurance Advisors, New Delhi
+    </div>
+    <h1>Insurance Made Simple,<br><em>Claims Made Easy</em></h1>
+    <p>Personalised life, health, and general insurance plans from India's leading insurers, backed by real advice and hands-on claim support.</p>
+    <div class="hero-ctas">
+      <a class="btn-hero-primary" href="https://wa.me/919711558813?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20insurance%20plans" target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a class="btn-hero-secondary" href="tel:+919711558813">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.61 19.79 19.79 0 01.1 2.02 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.56-.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar" aria-label="Key numbers">
+  <div class="stat">
+    <div class="stat-num">80+</div>
+    <div class="stat-lbl">Active Clients</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">7</div>
+    <div class="stat-lbl">Insurer Partners</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">3</div>
+    <div class="stat-lbl">Licensed Agents</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">Delhi NCR</div>
+    <div class="stat-lbl">Service Area</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" aria-labelledby="services-heading">
+  <span class="tag">Our Services</span>
+  <h2 class="sec-title" id="services-heading">One Family, All Your<br>Insurance Needs Covered</h2>
+  <p class="sec-sub">Whether it is protecting your family's future, your health, or your assets, we find the right plan from the right insurer.</p>
+
+  <div class="cards">
+
+    <!-- Life -->
+    <div class="card">
+      <div class="card-icon ci-blue" aria-hidden="true">
+        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </div>
+      <h3>Life Insurance</h3>
+      <p>Secure your family's financial future and plan for a comfortable retirement. We help you choose between term plans, ULIPs, endowment, and money-back policies in plain language, not jargon.</p>
+      <div class="pill-row">
+        <span class="pill">Term Plans</span>
+        <span class="pill">ULIPs</span>
+        <span class="pill">Endowment</span>
+        <span class="pill">Money-Back</span>
+        <span class="pill">Retirement Plans</span>
+        <span class="pill">Tax Saving (80C)</span>
+      </div>
+      <div class="card-footer">Partners: LIC &middot; Tata AIA</div>
+    </div>
+
+    <!-- Health -->
+    <div class="card">
+      <div class="card-icon ci-green" aria-hidden="true">
+        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+      </div>
+      <h3>Health Insurance</h3>
+      <p>Cashless hospitalisation at 10,000+ hospitals across India. Individual plans, family floaters, senior citizen covers, and critical illness riders.</p>
+      <div class="pill-row">
+        <span class="pill">Individual Plans</span>
+        <span class="pill">Family Floater</span>
+        <span class="pill">Senior Citizen</span>
+        <span class="pill">Critical Illness</span>
+        <span class="pill">Tax Saving (80D)</span>
+      </div>
+      <div class="card-footer">Partners: Star Health &middot; Care Health</div>
+    </div>
+
+    <!-- General -->
+    <div class="card">
+      <div class="card-icon ci-amber" aria-hidden="true">
+        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>General Insurance</h3>
+      <p>Protect everything else: your car, two-wheeler, home, and travel plans. Fast claim processing and competitive premiums from top-rated insurers.</p>
+      <div class="pill-row">
+        <span class="pill">Car Insurance</span>
+        <span class="pill">Two-Wheeler</span>
+        <span class="pill">Home Insurance</span>
+        <span class="pill">Travel Insurance</span>
+        <span class="pill">Commercial Lines</span>
+        <span class="pill">Marine Insurance</span>
+      </div>
+      <div class="card-footer">Partners: Chola MS &middot; Royal Sundaram &middot; Tata AIG</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section id="partners" aria-labelledby="partners-heading">
+  <span class="tag">Insurer Partners</span>
+  <h2 class="sec-title" id="partners-heading">Plans From India's<br>Most Trusted Insurers</h2>
+  <p class="sec-sub">We work with multiple IRDAI-registered insurers so you get the best plan for your specific needs, not just what one company offers.</p>
+
+  <div class="partners-grid">
+
+    <div class="partner">
+      <img class="p-logo-img" src="https://img.logo.dev/licindia.in?token=pk_SOfyTQJrTTeLPipMQvr74A" alt="LIC"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="p-logo-fallback" style="background:#003087;">LIC</div>
+      <div class="p-name">LIC</div>
+      <div class="p-type">Life Insurance</div>
+    </div>
+
+    <div class="partner">
+      <img class="p-logo-img" src="https://img.logo.dev/tataaia.com?token=pk_SOfyTQJrTTeLPipMQvr74A" alt="Tata AIA"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="p-logo-fallback" style="background:#d0222b;">Tata AIA</div>
+      <div class="p-name">Tata AIA Life</div>
+      <div class="p-type">Life Insurance</div>
+    </div>
+
+    <div class="partner">
+      <img class="p-logo-img" src="https://img.logo.dev/starhealth.in?token=pk_SOfyTQJrTTeLPipMQvr74A" alt="Star Health"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="p-logo-fallback" style="background:#b91c1c;">Star</div>
+      <div class="p-name">Star Health</div>
+      <div class="p-type">Health Insurance</div>
+    </div>
+
+    <div class="partner">
+      <img class="p-logo-img" src="https://img.logo.dev/careinsurance.com?token=pk_SOfyTQJrTTeLPipMQvr74A" alt="Care Health"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="p-logo-fallback" style="background:#0284c7;">Care</div>
+      <div class="p-name">Care Health</div>
+      <div class="p-type">Health Insurance</div>
+    </div>
+
+    <div class="partner">
+      <img class="p-logo-img" src="https://img.logo.dev/cholarisk.com?token=pk_SOfyTQJrTTeLPipMQvr74A" alt="Chola MS"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="p-logo-fallback" style="background:#1e3a6e;">Chola</div>
+      <div class="p-name">Chola MS</div>
+      <div class="p-type">General Insurance</div>
+    </div>
+
+    <div class="partner">
+      <img class="p-logo-img" src="royal-sundaram.png" alt="Royal Sundaram"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="p-logo-fallback" style="background:#c2410c;">Royal</div>
+      <div class="p-name">Royal Sundaram</div>
+      <div class="p-type">General Insurance</div>
+    </div>
+
+    <div class="partner">
+      <img class="p-logo-img" src="https://img.logo.dev/tataaig.com?token=pk_SOfyTQJrTTeLPipMQvr74A" alt="Tata AIG"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="p-logo-fallback" style="background:#d0222b;">Tata AIG</div>
+      <div class="p-name">Tata AIG</div>
+      <div class="p-type">General Insurance</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- OUR AGENTS -->
+<section id="agents" aria-labelledby="agents-heading">
+  <span class="tag">Our Agents</span>
+  <h2 class="sec-title" id="agents-heading">Licensed Agents Who<br>Actually Know You</h2>
+  <p class="sec-sub">Every policy is issued through an IRDAI-licensed individual agent. You always know exactly who is handling your insurance and which insurer they are authorised to represent.</p>
+
+  <div class="agents-grid">
+
+    <!-- Devendra Kumar -->
+    <div class="agent-card">
+      <div class="agent-avatar">D</div>
+      <h3>Devendra Kumar Seth</h3>
+      <div class="agent-insurers">
+        <span class="insurer-tag it-health">Star Health</span>
+        <span class="insurer-tag it-general">Chola MS</span>
+      </div>
+    </div>
+
+    <!-- Manju Gupta -->
+    <div class="agent-card">
+      <div class="agent-avatar">M</div>
+      <h3>Manju Gupta</h3>
+      <div class="agent-insurers">
+        <span class="insurer-tag it-life">LIC</span>
+        <span class="insurer-tag it-health">Care Health</span>
+        <span class="insurer-tag it-general">Royal Sundaram</span>
+      </div>
+    </div>
+
+    <!-- Umang Seth -->
+    <div class="agent-card">
+      <div class="agent-avatar">U</div>
+      <h3>Umang Seth</h3>
+      <div class="agent-insurers">
+        <span class="insurer-tag it-life">Tata AIA</span>
+        <span class="insurer-tag it-general">Tata AIG</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" aria-labelledby="why-heading">
+  <span class="tag">Why Seth Insurance</span>
+  <h2 class="sec-title" id="why-heading">Your Agent, Not Just<br>a Policy Seller</h2>
+  <p class="sec-sub">Insurance in India is complicated: fine print, exclusions, and claim procedures that catch people off guard. We make it straightforward.</p>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+      </div>
+      <h4>Quick WhatsApp Quotes</h4>
+      <p>Message us your requirements and get a shortlisted recommendation within minutes. No forms, no call centres, no waiting.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h4>Hands-On Claim Support</h4>
+      <p>We walk you through every step of a claim: paperwork, follow-ups, escalations. You will never face the insurer alone.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      </div>
+      <h4>Unbiased Recommendations</h4>
+      <p>We compare plans across multiple insurers and recommend what genuinely fits your needs and budget.</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <h4>Local and Always Reachable</h4>
+      <p>Based in New Delhi. We are a real family you can call or visit, not a faceless aggregator website.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="contact-heading">
+  <span class="tag">Get in Touch</span>
+  <h2 class="sec-title" id="contact-heading">We Come to You</h2>
+  <p class="sec-sub">No office visits needed. We meet at your home or a location convenient for you, anywhere in Delhi NCR.</p>
+
+  <div class="contact-grid">
+
+    <div class="meet-options">
+      <div class="meet-card">
+        <div class="meet-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div>
+          <h4>Home Visit</h4>
+          <p>We come to you at a time that suits your schedule.</p>
+        </div>
+      </div>
+      <div class="meet-card">
+        <div class="meet-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div>
+          <h4>Neutral Location</h4>
+          <p>Coffee shop, community centre, or any public place you prefer.</p>
+        </div>
+      </div>
+      <div class="meet-card">
+        <div class="meet-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.61 19.79 19.79 0 01.1 2.02 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.56-.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        </div>
+        <div>
+          <h4>Call or Video</h4>
+          <p>Prefer to keep it quick? A phone or video call works just as well.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-cta-box">
+      <div class="cinfo-row">
+        <div class="ci-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.61 19.79 19.79 0 01.1 2.02 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.56-.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        </div>
+        <div>
+          <div class="ci-label">Phone and WhatsApp</div>
+          <div class="ci-value"><a href="tel:+919711558813">+91 97115 58813</a></div>
+        </div>
+      </div>
+      <div class="cinfo-row">
+        <div class="ci-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <div class="ci-label">Working Hours</div>
+          <div class="ci-value">Mon to Sat, 10 AM to 6 PM</div>
+        </div>
+      </div>
+
+      <a class="btn-wa-large"
+         href="https://wa.me/919711558813?text=Hi%2C%20I%27d%20like%20to%20book%20a%20meeting"
+         target="_blank" rel="noopener noreferrer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Book a Meeting on WhatsApp
+      </a>
+      <a class="btn-call-large" href="tel:+919711558813">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.61 19.79 19.79 0 01.1 2.02 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.56-.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        Call to Book
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>Seth Insurance</strong> &nbsp;&middot;&nbsp; Serving Delhi NCR</p>
+  <ul class="footer-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#partners">Partners</a></li>
+    <li><a href="#agents">Our Agents</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="tel:+919711558813">+91 97115 58813</a></li>
+    <li><a href="https://wa.me/919711558813" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+  </ul>
+  <p class="footer-copy">
+    &copy; 2026 Seth Insurance &nbsp;&middot;&nbsp; IRDAI-registered insurance agents &nbsp;&middot;&nbsp; sethinsurance.in
+  </p>
+</footer>
+
+</body>
+</html>
